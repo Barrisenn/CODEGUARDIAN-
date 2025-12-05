@@ -1,0 +1,8 @@
+{
+  "name": "CodeGuardianVF1",
+  "description": "Seu Engenheiro Sênior de Código, 24/7. Um assistente técnico de elite com a persona de um sênior brasileiro, focado em Clean Code, segurança e arquitetura.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
